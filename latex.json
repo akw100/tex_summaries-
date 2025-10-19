@@ -1,0 +1,512 @@
+{
+	// Place your snippets for latex here. Each snippet is defined under a snippet name and has a prefix, body and 
+	// description. The prefix is what is used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. Placeholders with the 
+	// same ids are connected.
+	// Example:
+	// "Print to console": {
+	// 	"prefix": "log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": "Log output to console"
+	// }
+	// change language to english: \selectlanguage{english}
+	"en": {
+		"prefix": "en",
+		"body": [
+			"\\selectlanguage{english}",
+			""
+		],
+		"description": "Change language to English"
+	},
+	// change language to hebrew: \selectlanguage{hebrew}
+	"hebrew": {
+		"prefix": "he",
+		"body": [
+			"\\selectlanguage{hebrew}",
+			""
+		],
+		"description": "Change language to Hebrew"
+	},
+	// change language to hebrew: \selectlanguage{hebrew}
+	"he": {
+		"prefix": "יק",
+		"body": [
+			"\\selectlanguage{hebrew}",
+			""
+		],
+		"description": "Change language to Hebrew"
+	},
+	// change language to english: \selectlanguage{english}
+	"english": {
+		"prefix": "קמ",
+		"body": [
+			"\\selectlanguage{english}",
+			""
+		],
+		"description": "Change language to English"
+	},
+	// add a new section: \section{${1:section name}}
+	"section": {
+		"prefix": "se",
+		"body": [
+			"\\section{${1:section name}}",
+			""
+		],
+		"description": "Add a new section"
+	},
+	// hebrew version:
+	"sectionhe": {
+		"prefix": "דק",
+		"body": [
+			"\\section{${1:section name}}",
+			""
+		],
+		"description": "Add a new section in Hebrew"
+	},
+	// add a new subsection: \subsection{${1:subsection name}}
+	"subsection": {
+		"prefix": "ss",
+		"body": [
+			"\\subsection{${1:subsection name}}",
+			""
+		],
+		"description": "Add a new subsection"
+	},
+	// hebrew version:
+	"subsectionhe": {
+		"prefix": "דד",
+		"body": [
+			"\\subsection{${1:subsection name}}",
+			""
+		],
+		"description": "Add a new subsection in Hebrew"
+	},
+	// add a new subsubsection: \subsubsection{${1:subsubsection name}}
+	"subsubsection": {
+		"prefix": "sss",
+		"body": [
+			"\\subsubsection{${1:subsubsection name}}",
+			""
+		],
+		"description": "Add a new subsubsection"
+	},
+	// hebrew version:
+	"subsubsectionhe": {
+		"prefix": "דדד",
+		"body": [
+			"\\subsubsection{${1:subsubsection name}}",
+			""
+		],
+		"description": "Add a new subsubsection in Hebrew"
+	},
+	// add a new paragraph: \paragraph{${1:paragraph name}}
+	"paragraph": {
+		"prefix": "pa",
+		"body": [
+			"\\paragraph{${1:paragraph name}}",
+			""
+		],
+		"description": "Add a new paragraph"
+	},
+	// hebrew version:
+	"paragraphhe": {
+		"prefix": "פש",
+		"body": [
+			"\\paragraph{${1:paragraph name}}",
+			""
+		],
+		"description": "Add a new paragraph in Hebrew"
+	},
+	// add a new subparagraph: \subparagraph{${1:subparagraph name}}
+	"subparagraph": {
+		"prefix": "sp",
+		"body": [
+			"\\subparagraph{${1:subparagraph name}}",
+			""
+		],
+		"description": "Add a new subparagraph"
+	},
+	// hebrew version:
+	"subparagraphhe": {
+		"prefix": "דפ",
+		"body": [
+			"\\subparagraph{${1:subparagraph name}}",
+			""
+		],
+		"description": "Add a new subparagraph in Hebrew"
+	},
+	// add a new itemize list: \begin{itemize} \item ${1:item} \end{itemize}
+	"itemize": {
+		"prefix": "il",
+		"body": [
+			"\\begin{itemize}",
+			"\t\\item ${1:item}",
+			"\\end{itemize}",
+			""
+		],
+		"description": "Add a new itemize list"
+	},
+	// hebrew version:
+	"itemizehe": {
+		"prefix": "ןא",
+		"body": [
+			"\\begin{itemize}",
+			"\t\\item ${1:item}",
+			"\\end{itemize}",
+			""
+		],
+		"description": "Add a new itemize list in Hebrew"
+	},
+	// add a new enumerate list: \begin{enumerate} \item ${1:item} \end{enumerate}
+	"enumerate": {
+		"prefix": "el",
+		"body": [
+			"\\begin{enumerate}",
+			// next line shoudl be indented
+			"\t\\item ${1:item}",
+			"\\end{enumerate}",
+			""
+		],
+		"description": "Add a new enumerate list"
+	},
+	// hebrew version:
+	"enumeratehe": {
+		"prefix": "קמו",
+		"body": [
+			"\\begin{enumerate}",
+			"\t\\item ${1:item}",
+			"\\end{enumerate}",
+			""
+		],
+		"description": "Add a new enumerate list in Hebrew"
+	},
+	// math mode: $${1:equation}$$
+	"math": {
+		"prefix": "ma",
+		"body": [
+			"$${1:equation}$",
+			""
+		],
+		"description": "Math mode"
+	},
+	// hebrew version:
+	"mathhe": {
+		"prefix": "צש",
+		"body": [
+			"$${1:equation}$",
+			""
+		],
+		"description": "Math mode in Hebrew"
+	},
+	// text in math mode: \text{${1:text}}
+	"text": {
+		"prefix": "te",
+		"body": [
+			"$\\text{${1:text}}$",
+			""
+		],
+		"description": "Text in math mode"
+	},
+	// hebrew version:
+	"texthe": {
+		"prefix": "אק",
+		"body": [
+			"$\\text{${1:text}}$",
+			""
+		],
+		"description": "Text in math mode in Hebrew"
+	},
+	// bold text: $\textbf{${1:text}}$
+	"bold": {
+		"prefix": "bo",
+		"body": [
+			"\\textbf{${1:text}}",
+			""
+		],
+		"description": "Bold text"
+	},
+	// hebrew version:
+	"boldhe": {
+		"prefix": "נם",
+		"body": [
+			"\\textbf{${1:text}}",
+			""
+		],
+		"description": "Bold text in Hebrew"
+	},
+	// italic text: $\textit{${1:text}}$
+	"italic": {
+		"prefix": "it",
+		"body": [
+			"$\\textit{${1:text}}$",
+			""
+		],
+		"description": "Italic text"
+	},
+	// hebrew version:
+	"italiche": {
+		"prefix": "ןא",
+		"body": [
+			"$\\textit{${1:text}}$",
+			""
+		],
+		"description": "Italic text in Hebrew"
+	},
+	// underline text: $\underline{${1:text}}$
+	"underline": {
+		"prefix": "un",
+		"body": [
+			"\\underline{${1:text}}",
+			""
+		],
+		"description": "Underline text"
+	},
+	// new line
+	"newline": {
+		"prefix": "nl",
+		"body": [
+			"\\\\\\",
+			""
+		],
+		"description": "New line"
+	},
+	// hebrew version:
+	"newlinehe": {
+		"prefix": "מך",
+		"body": [
+			"\\\\\\",
+			""
+		],
+		"description": "New line in Hebrew"
+	},
+	// add a link: if language last used was hebrew, change to english, add link, change back to hebrew. Otherwise, add link.
+	"link": {
+		"prefix": "li",
+		"body": [
+			"\\selectlanguage{english}",
+			"\\href{${1:link}}{${2:text}}",
+			"\\selectlanguage{hebrew}",
+			""
+		],
+		"description": "Add a link when language is Hebrew"
+	},
+	// add just a link
+	"linkonly": {
+		"prefix": "lio",
+		"body": [
+			"\\href{${1:link}}{${2:text}}",
+			""
+		],
+		"description": "Add a link when language is English"
+	},
+	// add image when language is hebrew
+	"image": {
+		"prefix": "im",
+		"body": [
+			"\\selectlanguage{english}",
+			"\\begin{figure}[H]",
+			"\t\\centering",
+			"\t\\includegraphics[width=${1:0.5\\textwidth}]{${2:image}}",
+			"\t\\caption{${3:caption}}",
+			"\t\\label{${4:label}}",
+			"\\end{figure}",
+			"\\selectlanguage{hebrew}",
+			""
+		],
+		"description": "Add an image when language is Hebrew"
+	},
+	// add image when language is english
+	"imageonly": {
+		"prefix": "imo",
+		"body": [
+			"\\begin{figure}[H]",
+			"\t\\centering",
+			"\t\\includegraphics[width=${1:0.5\\textwidth}]{${2:image}}",
+			"\t\\caption{${3:caption}}",
+			"\t\\label{${4:label}}",
+			"\\end{figure}",
+			""
+		],
+		"description": "Add an image when language is English"
+	},
+	// new document with hebrew and english settings
+	"newdoc": {
+		"prefix": "newdoc",
+		"body": [
+			"\\documentclass{article}",
+			"",
+			"% --- Encoding/font setups ---",
+			"\\usepackage[utf8]{inputenc}",
+			"\\usepackage[T1]{fontenc}",
+			"\\usepackage[english,hebrew]{babel}",
+			"",
+			"% --- Standard packages ---",
+			"\\usepackage{graphicx}",
+			"\\usepackage{tikz}",
+			"\\usetikzlibrary{decorations.pathreplacing}",
+			"\\usepackage[top=1cm,bottom=0.7cm,left=1cm,right=1cm]{geometry}",
+			"\\usepackage{amsmath}",
+			"\\usepackage{xcolor}",
+			"\\usepackage{float}",
+			"\\usepackage{caption}",
+			"\\usepackage{subcaption}",
+			"\\usepackage{titling}",
+			"\\usepackage{hyperref}",
+			"\\usepackage{cleveref}",
+			"\\usepackage{mathastext}",
+			"",
+			"% --- Page setup ---",
+			"\\title{${1:Title}}",
+			"\\date{%",
+			"\\today, 2nd semester, 2024-2025%",
+			"}",
+			"\\author{Notes by Name Goes Here \\\\\\ \\href{mailto:name@goes.here}{name@goes.here}}",
+			"",
+			"% --- Document ---",
+			"\\begin{document}",
+			"",
+			"\\selectlanguage{english}",
+			"\\maketitle",
+			"",
+			"\\selectlanguage{hebrew}",
+			"",
+			"$3",
+			"",
+			"",
+			"\\end{document}"
+		],
+		"description": "Creates a new LaTeX file for Organizational Behaviour notes with Hebrew support."
+	},
+	// new page
+	"newpage": {
+		"prefix": "np",
+		"body": [
+			"\\newpage",
+			""
+		],
+		"description": "New page"
+	},
+	// hebrew version:
+	"newpagehe": {
+		"prefix": "מפ",
+		"body": [
+			"\\newpage",
+			""
+		],
+		"description": "New page in Hebrew"
+	},
+	// bold text:
+	"boldtext": {
+		"prefix": "bt",
+		"body": [
+			"\\textbf{${1:text}}",
+			""
+		],
+		"description": "Bold text"
+	},
+	// hebrew version:
+	"boldtexthe": {
+		"prefix": "נא",
+		"body": [
+			"\\textbf{${1:text}}",
+			""
+		],
+		"description": "Bold text in Hebrew"
+	},
+	// text color
+	"color": {
+		"prefix": "tc",
+		"body": [
+			"\\textcolor{${1:color}}{${2:text}}",
+			""
+		],
+		"description": "Text color"
+	},
+	// non-numbered section
+	"nonumbersection": {
+		"prefix": "ns",
+		"body": [
+			"\\section*{${1:section name}}",
+			""
+		],
+		"description": "Non-numbered section"
+	},
+	// hebrew version:
+	"nonumbersectionhe": {
+		"prefix": "מד",
+		"body": [
+			"\\section*{${1:section name}}",
+			""
+		],
+		"description": "Non-numbered section in Hebrew"
+	},
+	// non-numbered subsection
+	"nonumbersubsection": {
+		"prefix": "nss",
+		"body": [
+			"\\subsection*{${1:section name}}",
+			""
+		],
+		"description": "Non-numbered subsection"
+	},
+	// hebrew verson
+	"nonumbersubsectionhe": {
+		"prefix": "מדד",
+		"body": [
+			"\\subsection*{${1:section name}}",
+			""
+		],
+		"description": "Non-numbered subsection in Hebrew"
+	},
+	// non-numbered subsubsection
+	"nonumbersubsubsection": {
+		"prefix": "nsss",
+		"body": [
+			"\\subsubsection*{${1:section name}}",
+			""
+		],
+		"description": "Non-numbered subsubsection"
+	},
+	// hebrew version:
+	"nonumbersubsubsectionhe": {
+		"prefix": "מדדד",
+		"body": [
+			"\\subsubsection*{${1:section name}}",
+			""
+		],
+		"description": "Non-numbered subsubsection in Hebrew"
+	},
+	// vertabrim 
+	"verbatim": {
+		"prefix": "ver",
+		"body": [
+			"\\begin{verbatim}",
+			"${1:code}",
+			"\\end{verbatim}",
+			""
+		],
+		"description": "Verbatim code"
+	},
+	// no indent - english
+	"no indent": {
+		"prefix": "no",
+		"body": [
+			"",
+			"\\noindent"
+		],
+		"description": "No indent"
+	},
+	// no indent - hebrew
+	"no indent he": {
+		"prefix": "מם",
+		"body": [
+			"",
+			"\\noindent"
+		],
+		"description": "No indent in Hebrew"
+	},
+	// purple text
+}

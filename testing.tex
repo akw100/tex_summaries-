@@ -1,0 +1,60 @@
+\documentclass{article}
+
+% --- Encoding/font setups ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,hebrew]{babel}
+
+% --- Standard packages ---
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage[top=1cm,bottom=0.7cm,left=1cm,right=1cm]{geometry}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{titling}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{mathastext}
+
+% --- Page setup ---
+\title{ליך בעברית ב$vsCode$}
+\date{\today}
+\author{אילת וסרמן}
+
+% --- Document ---
+\begin{document}
+
+\selectlanguage{hebrew}
+\maketitle
+
+\section*{זאת כותרת!}
+כדי לכתוב ביעילות, אפשר ליצור קיצורים בעזרת $snippets$. 
+לדוגמה: במקום לכתוב $ \backslash \text{section*\} \{}$ אפשר לכתוב $ns$, מלשון $new~ section$. \\
+
+
+
+
+
+בנוסף, יש המון תוספים לאדיטורים שיכולים לייעל את הכתיבה, תנצלו אותם!
+
+
+
+
+\selectlanguage{english}
+\section*{Example in English}
+Every time you want to have a whole section that is in English, you can use the \verb|selectlanguage{english}| command. \\
+You can use VS Code snippets to save time, e.g. typing \verb|sec| gives you: 
+\begin{verbatim}
+\section*{Section Title}
+\end{verbatim}
+\selectlanguage{hebrew}
+
+
+
+
+
+\end{document}

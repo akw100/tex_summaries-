@@ -1,0 +1,12 @@
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# PDF outputs (keep if you want PDFs tracked; comment out to keep)
+# *.pdf
+
+
